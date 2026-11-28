@@ -1,0 +1,4 @@
+.DS_Store
+*.backup-*
+# Apps generated while testing the skeleton
+/test-apps/
